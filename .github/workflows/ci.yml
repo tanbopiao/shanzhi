@@ -33,7 +33,7 @@ jobs:
           directory: ./packages/designer/coverage
           token: ${{ secrets.CODECOV_TOKEN }}
           name: designer
-          fail_ci_if_error: true
+          fail_ci_if_error: false
           verbose: true
 
   upload-renderer-core:
@@ -59,7 +59,7 @@ jobs:
           directory: ./packages/renderer-core/coverage
           token: ${{ secrets.CODECOV_TOKEN }}
           name: renderer-core
-          fail_ci_if_error: true
+          fail_ci_if_error: false
           verbose: true
 
   upload-react-simulator-renderer:
@@ -85,7 +85,7 @@ jobs:
           directory: ./packages/react-simulator-renderer/coverage
           token: ${{ secrets.CODECOV_TOKEN }}
           name: react-simulator-renderer
-          fail_ci_if_error: true
+          fail_ci_if_error: false
           verbose: true
 
   upload-code-generator:
@@ -112,5 +112,5 @@ jobs:
           directory: ./modules/code-generator/coverage
           token: ${{ secrets.CODECOV_TOKEN }}
           name: code-generator
-          fail_ci_if_error: true
+          fail_ci_if_error: false
           verbose: true
