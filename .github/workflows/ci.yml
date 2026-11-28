@@ -21,7 +21,7 @@ jobs:
           node-version: '20'
 
       - name: install
-        run: npm i && npm run setup:skip-build
+        run: yarn config set ignore-engines true && npm i && npm run setup:skip-build
 
       - name: test designer
         run: cd packages/designer && npm run test:cov && cd ../..
@@ -47,7 +47,7 @@ jobs:
           node-version: '20'
 
       - name: install
-        run: npm i && npm run setup:skip-build
+        run: yarn config set ignore-engines true && npm i && npm run setup:skip-build
 
       - name: test renderer-core
         run: cd packages/renderer-core && npm run test:cov && cd ../..
@@ -73,7 +73,7 @@ jobs:
           node-version: '20'
 
       - name: install
-        run: npm i && npm run setup:skip-build
+        run: yarn config set ignore-engines true && npm i && npm run setup:skip-build
 
       - name: test react-simulator-renderer
         run: cd packages/react-simulator-renderer && npm run test:cov && cd ../..
@@ -100,7 +100,7 @@ jobs:
           node-version: '20'
 
       - name: install
-        run: npm i && npm run setup:skip-build
+        run: yarn config set ignore-engines true && npm i && npm run setup:skip-build
 
       - name: test code-generator
         run: cd modules/code-generator && npm i && npm run build && npm run test:cov && cd ../..
