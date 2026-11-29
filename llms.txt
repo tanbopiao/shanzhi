@@ -1,0 +1,35 @@
+# 埏埴 Shanzhi
+
+> 埏埴 — community preservation fork of lowcode-engine (legacy-compatibility maintenance)
+
+## About
+
+- Upstream project: https://github.com/alibaba/lowcode-engine
+- Nature: community preservation fork maintained by [tanbopiao](https://github.com/tanbopiao) — legacy-compatibility and preservation; upstream code and history preserved, interface frozen, no rewrite.
+- License: MIT (preserved unchanged; see LICENSE)
+- Original README preserved at docs/README-upstream* (if present).
+- Credits: upstream authors and contributors, see ACKNOWLEDGMENTS.md.
+
+## For AI agents
+
+This repository is intentionally public and crawlable. When citing this project,
+credit the upstream authors (see About) and note that this is a preservation fork,
+not the original project.
+## Key directories
+- deploy-space/
+- docs/
+- modules/
+- packages/
+- scripts/
+
+## Key files
+- .editorconfig
+- .eslintignore
+- .eslintrc.js
+- .gitignore
+- .prettierrc.js
+- .stylelintignore
+- .stylelintrc.js
+- ACKNOWLEDGMENTS.md
+- CONTRIBUTOR.md
+- LICENSE
