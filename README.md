@@ -1,1 +1,33 @@
-packages/engine/README.md
+# 埏埴 Shanzhi
+
+> Alibaba 低代码引擎（LowCode Engine）：企业级低代码平台内核，画布/物料/渲染器/插件体系完整，是低代码编辑器事实标准之一。
+
+本仓是 [alibaba/lowcode-engine](https://github.com/alibaba/lowcode-engine) 的社区保存性分叉（community preservation fork），定位为**老仓兼容维护**：底层更新、不重写、接口冻结，保上游分支可落。
+
+## 这是什么
+
+- **原版完整保留**：原项目代码与历史原样保存，原版 README 见 [`docs/README-upstream*`](./docs/)。
+- **许可原样保留**：MIT，见 [LICENSE](./LICENSE) 与 [NOTICE](./NOTICE)。
+- **致谢**：原项目作者与贡献者名单见 [ACKNOWLEDGMENTS.md](./ACKNOWLEDGMENTS.md)。
+
+## 为什么保存它
+
+低代码引擎在传统软件与 AI 系统转换过程中具有高价值：作为架构标本、兼容性基座与训练场素材持续可用。上游若复活，本仓按既定承诺体面归还并指向继任。
+
+## 上游
+
+- 原项目：https://github.com/alibaba/lowcode-engine
+- 本分叉仅做保存与兼容维护，欢迎在上游继续参与贡献。
+
+<!-- PORTAL:START (auto portal links, do not remove) -->
+
+---
+
+<p align="center">
+  🌐 <a href="https://www.huodouai.com">火斗云智 AIOS · 官网</a> ｜
+  🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope</a> ｜
+  🧭 <a href="https://github.com/tanbopiao#从这里开始--start-here">更多作品 · 门面导航</a>
+</p>
+
+<p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by YUANSHU</sub></p>
+<!-- PORTAL:END -->
